@@ -1,4 +1,4 @@
-# 🤖 AI Resume Analyzer
+#  AI Resume Analyzer
 
 An advanced AI-powered Resume Analyzer built using Python, Streamlit, NLP, and MySQL.  
 This project helps users analyze resumes, extract skills, calculate ATS match scores, compare resumes with job roles, and generate professional PDF reports.
@@ -7,9 +7,9 @@ Designed with authentication, email verification, resume history tracking, and i
 
 ---
 
-# 🚀 Features
+#  Features
 
-## 🔐 Authentication System
+## Authentication System
 - User Signup & Login
 - Secure Password Hashing
 - Email Verification System
@@ -17,7 +17,7 @@ Designed with authentication, email verification, resume history tracking, and i
 - Logout Functionality
 - Account Management
 
-## 📄 Resume Analysis
+## Resume Analysis
 - Upload Resume Files
 - PDF, DOCX, DOC, TXT Support
 - Automatic Resume Text Extraction
@@ -26,26 +26,26 @@ Designed with authentication, email verification, resume history tracking, and i
 - Job Role Matching
 - Missing Skills Detection
 
-## 📊 Smart Insights
+## Smart Insights
 - Resume Skill Analysis
 - Match Score Breakdown
 - Matched Skills Visualization
 - Missing Skills Suggestions
 - Role-Based Skill Comparison
 
-## 📥 PDF Report Generation
+## PDF Report Generation
 - Professional Resume Analysis Report
 - Downloadable PDF Reports
 - ATS Summary
 - Skills Overview
 
-## 👤 User Dashboard
+## User Dashboard
 - Resume History Tracking
 - Account Settings
 - Email Update Option
 - Delete Account Feature
 
-## 🎨 UI Features
+##  UI Features
 - Clean Streamlit Interface
 - Responsive Dashboard
 - Interactive Skill Badges
@@ -53,36 +53,36 @@ Designed with authentication, email verification, resume history tracking, and i
 
 ---
 
-# 🛠️ Tech Stack
+#  Tech Stack
 
-## 💻 Programming & Backend
+##  Programming & Backend
 - Python
 - Streamlit
 - SQLAlchemy
 - MySQL
 
-## 🧠 AI / NLP
+##  AI / NLP
 - spaCy
 - NLP-based Skill Extraction
 - Resume Parsing
 - ATS Matching Logic
 
-## 📄 File Processing
+##  File Processing
 - PyPDF2
 - python-docx
 
-## 🔐 Authentication & Security
+##  Authentication & Security
 - Werkzeug Security
 - Password Hashing
 - Email Verification
 - OTP Authentication
 
-## 📊 Reporting
+##  Reporting
 - Custom PDF Report Generator
 
 ---
 
-# 📂 Project Structure
+#  Project Structure
 
 ```bash
 AI-Resume-Analyzer/
@@ -118,9 +118,9 @@ AI-Resume-Analyzer/
 
 ---
 
-# ⚙️ Installation
+#  Installation
 
-## 1️⃣ Clone Repository
+## 1️ Clone Repository
 
 ```bash
 git clone https://github.com/ayanali0249/ai-resume-analyzer.git
@@ -128,7 +128,7 @@ git clone https://github.com/ayanali0249/ai-resume-analyzer.git
 
 ---
 
-## 2️⃣ Open Project Folder
+## 2️ Open Project Folder
 
 ```bash
 cd ai-resume-analyzer
@@ -136,7 +136,7 @@ cd ai-resume-analyzer
 
 ---
 
-## 3️⃣ Create Virtual Environment
+## 3️ Create Virtual Environment
 
 ### Windows
 
@@ -154,7 +154,7 @@ source venv/bin/activate
 
 ---
 
-## 4️⃣ Install Dependencies
+## 4️ Install Dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -162,7 +162,7 @@ pip install -r requirements.txt
 
 ---
 
-# 🗄️ Database Setup
+#  Database Setup
 
 ## Create MySQL Database
 
@@ -186,7 +186,7 @@ python init_db.py
 
 ---
 
-# ▶️ Run Application
+#  Run Application
 
 ```bash
 streamlit run app.py
@@ -200,30 +200,28 @@ http://localhost:8501
 
 ---
 
-# 📸 Application Features Preview
-
-## 🔐 Authentication
+##  Authentication
 - Login
 - Signup
 - Email Verification
 - OTP Verification
 
-## 📄 Resume Upload
+##  Resume Upload
 - Upload Resume
 - Extract Skills
 - Match Job Roles
 
-## 📊 ATS Analysis
+##  ATS Analysis
 - Match Percentage
 - Matched Skills
 - Missing Skills
 
-## 📥 PDF Reports
+##  PDF Reports
 - Download Analysis Report
 
 ---
 
-# 🌟 Future Improvements
+#  Future Improvements
 
 - AI Resume Suggestions
 - GPT-based Resume Optimization
@@ -234,23 +232,15 @@ http://localhost:8501
 - Admin Dashboard
 - Recruiter Portal
 
-# 📬 Contact
+#  Contact
 
-## 📧 Email
-ayanali0249@gmail.com
+-  Email: ayanali0249@gmail.com
+-  LinkedIn: https://linkedin.com/in/ayanali0249
+-  GitHub: https://github.com/ayanali0249
+-  Portfolio: https://ayan-ali-0249.netlify.app
 
-## 🔗 LinkedIn
-https://linkedin.com/in/ayanali0249
-
-## 💻 GitHub
-https://github.com/ayanali0249
-
-## 🌐 Portfolio
-https://ayan-ali-0249.netlify.app
-
-## 📸 Instagram
-https://instagram.com/ayanali_0249
+---
 
 <p align="center">
-  Built with ❤️ and AI Innovation by <strong>Ayan Ali</strong>
+  Built with Love by <strong>Ayan Ali</strong>
 </p>
